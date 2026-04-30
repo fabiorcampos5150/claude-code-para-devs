@@ -1,0 +1,46 @@
+# Dependências
+node_modules/
+.pnp
+.pnp.js
+
+# Ambiente (NUNCA commitar)
+.env
+.env.local
+.env.*.local
+
+# Banco de dados local
+*.db
+*.sqlite
+*.db-shm
+*.db-wal
+
+# Build
+dist/
+build/
+.next/
+out/
+
+# Cache
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# Logs
+*.log
+logs/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Testes
+coverage/
+.nyc_output/
+
+# Temporários
+tmp/
+temp/
